@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: RosterCraft
+## Notes: Legacy Professions, Milestones & Alt Bags/Bank Tracker for WoW: Forever.
+## Author: Jean-Jonas
+## Version: 2.0.2
+## SavedVariables: RosterCraftDB, LegacyRosterDB
+## IconTexture: Interface\AddOns\RosterCraft\RosterCraftIcon\RosterCraftIcon.tga
+
+RosterCraft.lua
